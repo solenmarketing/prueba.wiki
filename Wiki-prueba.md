@@ -18,7 +18,7 @@ slug string
 disabled boolean
 createdAt number
 modifiedAt number
-images Images[]
+images Image[]
 retailPrice number
 retailOfferPrice number
 wholesalePrice number
