@@ -6,7 +6,7 @@ erDiagram
 
 Product o|--|| Brand : contains
 Product o|--|| Category : contains
-Product o|--|| Images : contains
+Product o|--|| Image : contains
 
 Product {
 name string
@@ -50,7 +50,7 @@ createdAt number
 modifiedAt number
 }
 
-Images {
+Image {
 originalName string
 name string
 fullResolution string
@@ -68,7 +68,7 @@ type string
 
 erDiagram
 
-User o|--|| Images : contains
+User o|--|| Image : contains
 
 User {
 name string
