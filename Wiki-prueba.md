@@ -15,7 +15,7 @@ categoryId string
 id string
 objectID string
 slug string
-disabled boolean
+isDisabled boolean
 createdAt number
 modifiedAt number
 images Image[]
@@ -29,7 +29,10 @@ color string
 products Product[]
 sales number
 brandId string
-featured boolean
+isFeatured boolean
+isDeleted boolean
+deletedAt number
+deleterId string
 }
 
 Brand {
@@ -44,7 +47,7 @@ Category {
 name string
 id string
 objectID string
-hide boolean
+isHide boolean
 categoryId string
 createdAt number
 modifiedAt number
@@ -69,6 +72,7 @@ type string
 erDiagram
 
 User o|--|| Image : contains
+User o|--|| Role : contains
 
 User {
 name string
@@ -78,11 +82,20 @@ id string
 objectID string
 createdAt number
 modifiedAt number
-role Role
+roleId string
 phone string
-disabled boolean
+isDisabled boolean
 sales number
 avatar Image
+notes string
+}
+
+Role {
+id string
+objectID string
+createdAt number
+modifiedAt number
+permissions string[]
 }
 
 ```
