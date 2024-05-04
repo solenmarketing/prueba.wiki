@@ -61,3 +61,28 @@ type string
 }
     
 ```
+
+## Users
+
+```mermaid
+
+erDiagram
+
+User o|--|| Images : contains
+
+User {
+name string
+lastName string
+email string
+id string
+objectID string
+createdAt number
+modifiedAt number
+role Role
+phone string
+disabled boolean
+sales number
+avatar Image
+}
+
+```
